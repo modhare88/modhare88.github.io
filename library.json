@@ -1,0 +1,370 @@
+{
+ "site": {
+  "title_en": "Sanskrit & Vedic Study Library",
+  "title_mr": "संस्कृत व वैदिक अभ्यास ग्रंथालय",
+  "tagline_en": "Verse-by-verse study of the Upaniṣads, Gītās, ācāryas and saints — Sanskrit, grammar, commentary, English and Marathi. Free, open and readable offline.",
+  "tagline_mr": "उपनिषदे, गीता, आचार्य आणि संतांचे श्लोकशः अध्ययन — संस्कृत, व्याकरण, भाष्य, इंग्रजी आणि मराठी. मोफत, खुले आणि ऑफलाइनही वाचता येते.",
+  "github": "https://github.com/modhare88",
+  "base": "https://modhare88.github.io"
+ },
+ "groups": [
+  {
+   "id": "upanishads",
+   "en": "Upaniṣads",
+   "mr": "उपनिषदे",
+   "sub_en": "The Śruti's philosophical core — thirteen principal Upaniṣads, each mantra on its own page.",
+   "sub_mr": "श्रुतीचा तात्त्विक गाभा — तेरा प्रमुख उपनिषदे, प्रत्येक मंत्र स्वतंत्र पानावर."
+  },
+  {
+   "id": "gita",
+   "en": "Gītā & Darśana",
+   "mr": "गीता व दर्शन",
+   "sub_en": "The Gītās and the Yoga tradition.",
+   "sub_mr": "गीता आणि योगपरंपरा."
+  },
+  {
+   "id": "acharyas",
+   "en": "Ācāryas",
+   "mr": "आचार्य",
+   "sub_en": "Works of the great Vedānta teachers.",
+   "sub_mr": "महान वेदान्त आचार्यांचे ग्रंथ."
+  },
+  {
+   "id": "sants",
+   "en": "Marathi Sant-sāhitya",
+   "mr": "मराठी संतसाहित्य",
+   "sub_en": "The Marathi saints' great works.",
+   "sub_mr": "मराठी संतांचे श्रेष्ठ ग्रंथ."
+  },
+  {
+   "id": "itihasa",
+   "en": "Purāṇa, Itihāsa & Kāvya",
+   "mr": "पुराण, इतिहास व काव्य",
+   "sub_en": "Texts from the Purāṇas, Itihāsa and Sanskrit poetry.",
+   "sub_mr": "पुराणे, इतिहास आणि संस्कृत काव्यातील ग्रंथ."
+  }
+ ],
+ "items": [
+  {
+   "id": "isha",
+   "group": "upanishads",
+   "repo": "ishavasya-upanishad",
+   "deva": "ईशावास्योपनिषत्",
+   "en": "Īśāvāsya Upaniṣad",
+   "mr": "ईशावास्य उपनिषद",
+   "veda": "Śukla Yajurveda",
+   "count": 18,
+   "desc_en": "Eighteen mantras on renunciation and enjoyment — the shortest and most quoted Upaniṣad.",
+   "desc_mr": "त्यागपूर्वक भोग यावरील अठरा मंत्र — सर्वाधिक उद्धृत लघु उपनिषद.",
+   "aliases": "isha isa ishopanishad ishavasyopanishad"
+  },
+  {
+   "id": "kena",
+   "group": "upanishads",
+   "repo": "kena-upanishad",
+   "deva": "केनोपनिषत्",
+   "en": "Kena Upaniṣad",
+   "mr": "केन उपनिषद",
+   "veda": "Sāmaveda",
+   "count": 34,
+   "desc_en": "Who moves the mind? The ear of the ear — Brahman beyond knowing.",
+   "desc_mr": "मनाला कोण प्रेरित करते? कानाचा कान — जाणण्यापलीकडील ब्रह्म.",
+   "aliases": "kenopanishad"
+  },
+  {
+   "id": "katha",
+   "group": "upanishads",
+   "repo": "katha-upanishad",
+   "deva": "कठोपनिषत्",
+   "en": "Kaṭha Upaniṣad",
+   "mr": "कठ उपनिषद",
+   "veda": "Kṛṣṇa Yajurveda",
+   "count": 120,
+   "desc_en": "Naciketas questions Yama on death and the Self.",
+   "desc_mr": "नचिकेता यमाला मृत्यू आणि आत्म्याविषयी प्रश्न विचारतो.",
+   "aliases": "kathopanishad kathaka"
+  },
+  {
+   "id": "prashna",
+   "group": "upanishads",
+   "repo": "prashna-upanishad",
+   "deva": "प्रश्नोपनिषत्",
+   "en": "Praśna Upaniṣad",
+   "mr": "प्रश्न उपनिषद",
+   "veda": "Atharvaveda",
+   "count": 67,
+   "desc_en": "Six questions to Sage Pippalāda on prāṇa, creation and Om.",
+   "desc_mr": "पिप्पलाद ऋषींना सहा प्रश्न — प्राण, सृष्टी आणि ओंकार.",
+   "aliases": "prasna prashnopanishad"
+  },
+  {
+   "id": "mundaka",
+   "group": "upanishads",
+   "repo": "mundaka-upanishad",
+   "deva": "मुण्डकोपनिषत्",
+   "en": "Muṇḍaka Upaniṣad",
+   "mr": "मुण्डक उपनिषद",
+   "veda": "Atharvaveda",
+   "count": 64,
+   "desc_en": "The higher and lower knowledge; two birds on one tree.",
+   "desc_mr": "परा आणि अपरा विद्या; एकाच झाडावरील दोन पक्षी.",
+   "aliases": "mundakopanishad"
+  },
+  {
+   "id": "mandukya",
+   "group": "upanishads",
+   "repo": "mandukya-upanishad",
+   "deva": "माण्डूक्योपनिषत्",
+   "en": "Māṇḍūkya Upaniṣad",
+   "mr": "माण्डूक्य उपनिषद",
+   "veda": "Atharvaveda",
+   "count": 227,
+   "desc_en": "Om and the four states of consciousness, with Gauḍapāda's Kārikā.",
+   "desc_mr": "ओंकार आणि चार अवस्था, गौडपादकारिकेसह.",
+   "aliases": "mandukyopanishad gaudapada karika"
+  },
+  {
+   "id": "taittiriya",
+   "group": "upanishads",
+   "repo": "taittiriya-upanishad",
+   "deva": "तैत्तिरीयोपनिषत्",
+   "en": "Taittirīya Upaniṣad",
+   "mr": "तैत्तिरीय उपनिषद",
+   "veda": "Kṛṣṇa Yajurveda",
+   "count": 52,
+   "desc_en": "Śīkṣā, Brahmānanda and Bhṛgu vallīs — the five sheaths and bliss.",
+   "desc_mr": "शिक्षा, ब्रह्मानंद आणि भृगु वल्ली — पंचकोश आणि आनंद.",
+   "aliases": "taittiriyopanishad"
+  },
+  {
+   "id": "aitareya",
+   "group": "upanishads",
+   "repo": "aitareya-upanishad",
+   "deva": "ऐतरेयोपनिषत्",
+   "en": "Aitareya Upaniṣad",
+   "mr": "ऐतरेय उपनिषद",
+   "veda": "Ṛgveda",
+   "count": 33,
+   "desc_en": "Creation from the Self; “consciousness is Brahman”.",
+   "desc_mr": "आत्म्यापासून सृष्टी; “प्रज्ञानं ब्रह्म”.",
+   "aliases": "aitareyopanishad"
+  },
+  {
+   "id": "chandogya",
+   "group": "upanishads",
+   "repo": "chandogya-upanishad",
+   "deva": "छान्दोग्योपनिषत्",
+   "en": "Chāndogya Upaniṣad",
+   "mr": "छान्दोग्य उपनिषद",
+   "veda": "Sāmaveda",
+   "count": 629,
+   "desc_en": "Tat tvam asi — Uddālaka and Śvetaketu, and the great Sāma-vidyās.",
+   "desc_mr": "तत्त्वमसि — उद्दालक आणि श्वेतकेतू, आणि महान साम-विद्या.",
+   "aliases": "chandogyopanishad tat tvam asi"
+  },
+  {
+   "id": "brihadaranyaka",
+   "group": "upanishads",
+   "repo": "brihadaranyaka-upanishad",
+   "deva": "बृहदारण्यकोपनिषत्",
+   "en": "Bṛhadāraṇyaka Upaniṣad",
+   "mr": "बृहदारण्यक उपनिषद",
+   "veda": "Śukla Yajurveda",
+   "count": 435,
+   "desc_en": "The largest Upaniṣad: Yājñavalkya, Maitreyī, neti neti.",
+   "desc_mr": "सर्वात मोठे उपनिषद: याज्ञवल्क्य, मैत्रेयी, नेति नेति.",
+   "aliases": "brhadaranyaka brihadaranyakopanishad yajnavalkya"
+  },
+  {
+   "id": "shvetashvatara",
+   "group": "upanishads",
+   "repo": "shvetashvatara-upanishad",
+   "deva": "श्वेताश्वतरोपनिषत्",
+   "en": "Śvetāśvatara Upaniṣad",
+   "mr": "श्वेताश्वतर उपनिषद",
+   "veda": "Kṛṣṇa Yajurveda",
+   "count": 113,
+   "desc_en": "The theistic Upaniṣad — the Lord, māyā and the Sāṅkhya-Yoga vision.",
+   "desc_mr": "ईश्वरवादी उपनिषद — ईश्वर, माया आणि सांख्य-योग दृष्टी.",
+   "aliases": "svetasvatara shwetashwatara"
+  },
+  {
+   "id": "kaushitaki",
+   "group": "upanishads",
+   "repo": "kaushitaki-upanishad",
+   "deva": "कौषीतकिउपनिषत्",
+   "en": "Kauṣītaki Upaniṣad",
+   "mr": "कौषीतकि उपनिषद",
+   "veda": "Ṛgveda",
+   "count": 51,
+   "desc_en": "Citra and the path of the gods; prāṇa as Brahman.",
+   "desc_mr": "चित्र आणि देवयान; प्राण हेच ब्रह्म.",
+   "aliases": "kausitaki"
+  },
+  {
+   "id": "maitrayaniya",
+   "group": "upanishads",
+   "repo": "maitrayaniya-upanishad",
+   "deva": "मैत्रायणीयोपनिषत्",
+   "en": "Maitrāyaṇīya Upaniṣad",
+   "mr": "मैत्रायणीय उपनिषद",
+   "veda": "Kṛṣṇa Yajurveda",
+   "count": 73,
+   "desc_en": "Bṛhadratha's renunciation, the Self in the body, the sixfold yoga.",
+   "desc_mr": "बृहद्रथाचा वैराग्य, देहातील आत्मा, षडंग योग.",
+   "aliases": "maitrayani maitri"
+  },
+  {
+   "id": "gita",
+   "group": "gita",
+   "repo": "bhagavad-gita",
+   "deva": "श्रीमद्भगवद्गीता",
+   "en": "Bhagavad Gītā",
+   "mr": "भगवद्गीता",
+   "count": 701,
+   "desc_en": "Kṛṣṇa's 700 verses to Arjuna, with word-by-word grammar.",
+   "desc_mr": "अर्जुनाला श्रीकृष्णाचा ७०० श्लोकांचा उपदेश, शब्दशः व्याकरणासह.",
+   "aliases": "geeta gita bhagwad bhagawad krishna arjuna"
+  },
+  {
+   "id": "ashtavakra",
+   "group": "gita",
+   "repo": "ashtavakra-gita",
+   "deva": "अष्टावक्रगीता",
+   "en": "Aṣṭāvakra Gītā",
+   "mr": "अष्टावक्रगीता",
+   "count": 298,
+   "desc_en": "The non-dual dialogue of Aṣṭāvakra and King Janaka.",
+   "desc_mr": "अष्टावक्र आणि राजा जनक यांचा अद्वैतपर संवाद.",
+   "aliases": "astavakra ashtavakra geeta janaka"
+  },
+  {
+   "id": "patanjali",
+   "group": "gita",
+   "repo": "patanjali",
+   "deva": "पतञ्जलि",
+   "en": "Patañjali",
+   "mr": "पतंजली",
+   "count": 2016,
+   "desc_en": "The Yogasūtra and the Mahābhāṣya, with Sanskrit commentaries.",
+   "desc_mr": "योगसूत्र आणि महाभाष्य, संस्कृत टीकांसह.",
+   "aliases": "yoga sutra yogasutra mahabhashya"
+  },
+  {
+   "id": "shankara",
+   "group": "acharyas",
+   "repo": "shankaracharya",
+   "deva": "आदिशङ्कराचार्यः",
+   "en": "Ādi Śaṅkarācārya",
+   "mr": "आदि शंकराचार्य",
+   "count": 1739,
+   "desc_en": "Bhāṣyas, prakaraṇa-granthas and stotras of Advaita Vedānta.",
+   "desc_mr": "अद्वैत वेदान्ताची भाष्ये, प्रकरणग्रंथ आणि स्तोत्रे.",
+   "aliases": "shankaracharya sankara sankaracharya adi shankara advaita"
+  },
+  {
+   "id": "ramanuja",
+   "group": "acharyas",
+   "repo": "ramanujacharya",
+   "deva": "रामानुजाचार्यः",
+   "en": "Rāmānujācārya",
+   "mr": "रामानुजाचार्य",
+   "count": 709,
+   "desc_en": "Bhāṣyas, gadyas and prakaraṇas of Viśiṣṭādvaita.",
+   "desc_mr": "विशिष्टाद्वैताची भाष्ये, गद्ये आणि प्रकरणे.",
+   "aliases": "ramanujacharya vishishtadvaita visistadvaita"
+  },
+  {
+   "id": "dnyaneshwari",
+   "group": "sants",
+   "repo": "dnyaneshwari",
+   "deva": "ज्ञानेश्वरी",
+   "en": "Dnyāneśvarī",
+   "mr": "ज्ञानेश्वरी",
+   "count": 9038,
+   "desc_en": "Saint Dnyāneśvar's Marathi Gītā commentary — Rajwade and Eknath recensions.",
+   "desc_mr": "संत ज्ञानेश्वरांची गीतेवरील मराठी टीका — राजवाडे आणि एकनाथी पाठ.",
+   "aliases": "jnaneshwari dnyaneshwar gyaneshwari dnyanesvari"
+  },
+  {
+   "id": "ramdas",
+   "group": "sants",
+   "repo": "samarth-ramdas",
+   "deva": "समर्थ रामदास",
+   "en": "Samarth Ramdās",
+   "mr": "समर्थ रामदास",
+   "count": 8243,
+   "desc_en": "Dāsbodh, Manāche Śloka, Ātmārām and more.",
+   "desc_mr": "दासबोध, मनाचे श्लोक, आत्माराम आणि बरेच काही.",
+   "aliases": "ramdas samarth dasbodh manache shlok"
+  },
+  {
+   "id": "parashurama",
+   "group": "itihasa",
+   "repo": "parashurama",
+   "deva": "परशुरामः",
+   "en": "Paraśurāma texts",
+   "mr": "परशुरामविषयक ग्रंथ",
+   "count": 347,
+   "desc_en": "Paraśurāma passages from the Purāṇas and Itihāsa.",
+   "desc_mr": "पुराणे आणि इतिहासातील परशुरामविषयक भाग.",
+   "aliases": "parashuram parasurama"
+  },
+  {
+   "id": "vyadesvar",
+   "group": "itihasa",
+   "repo": "vyadesvar",
+   "deva": "श्रीव्याडेश्वरोदयम्",
+   "en": "Vyāḍeśvarodaya",
+   "mr": "श्रीव्याडेश्वरोदय",
+   "count": null,
+   "desc_en": "Śrī Vyāḍeśvarodaya (Vyāḍeśvara Māhātmya), a Sanskrit mahākāvya.",
+   "desc_mr": "श्रीव्याडेश्वरोदय (व्याडेश्वर माहात्म्य) — संस्कृत महाकाव्य.",
+   "aliases": "vyadeshwar vyadeshwarodaya"
+  }
+ ],
+ "planned": [
+  {
+   "en": "The four Vedas",
+   "mr": "चार वेद",
+   "deva": "ऋग्-यजुः-साम-अथर्व",
+   "desc_en": "Saṃhitās of the Ṛg, Yajur, Sāma and Atharva Vedas.",
+   "desc_mr": "ऋग्, यजुः, साम आणि अथर्व वेदांच्या संहिता."
+  },
+  {
+   "en": "Purāṇas",
+   "mr": "पुराणे",
+   "deva": "पुराणानि",
+   "desc_en": "The Mahāpurāṇas and regional māhātmyas.",
+   "desc_mr": "महापुराणे आणि स्थलमाहात्म्ये."
+  },
+  {
+   "en": "Rāmāyaṇa & Mahābhārata",
+   "mr": "रामायण व महाभारत",
+   "deva": "इतिहासः",
+   "desc_en": "The two Itihāsas, verse by verse.",
+   "desc_mr": "दोन्ही इतिहासग्रंथ, श्लोकशः."
+  },
+  {
+   "en": "Brahmasūtra",
+   "mr": "ब्रह्मसूत्र",
+   "deva": "ब्रह्मसूत्राणि",
+   "desc_en": "The sūtras of Bādarāyaṇa with the classical bhāṣyas.",
+   "desc_mr": "बादरायणांची सूत्रे, शास्त्रीय भाष्यांसह."
+  },
+  {
+   "en": "Stotras",
+   "mr": "स्तोत्रे",
+   "deva": "स्तोत्रसंग्रहः",
+   "desc_en": "A collection of Sanskrit stotras with meanings.",
+   "desc_mr": "अर्थासह संस्कृत स्तोत्रसंग्रह."
+  },
+  {
+   "en": "More languages",
+   "mr": "आणखी भाषा",
+   "deva": "",
+   "desc_en": "Translations beyond English and Marathi — Hindi and the other Indian languages.",
+   "desc_mr": "इंग्रजी आणि मराठीपलीकडील भाषांतरे — हिंदी आणि इतर भारतीय भाषा."
+  }
+ ]
+}
