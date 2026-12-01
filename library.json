@@ -30,6 +30,13 @@
    "sub_mr": "महान वेदान्त आचार्यांचे ग्रंथ."
   },
   {
+   "id": "stotras",
+   "en": "Stotras & Hymns",
+   "mr": "स्तोत्रे व सूक्ते",
+   "sub_en": "223 stotras, sūktas, kavacas and sahasranāmas — search any stotra by name, deity or theme.",
+   "sub_mr": "223 स्तोत्रे, सूक्ते, कवचे आणि सहस्रनामे — नाव, देवता किंवा विषयावरून कोणतेही स्तोत्र शोधा."
+  },
+  {
    "id": "sants",
    "en": "Marathi Sant-sāhitya",
    "mr": "मराठी संतसाहित्य",
@@ -321,6 +328,21 @@
    "desc_en": "Śrī Vyāḍeśvarodaya (Vyāḍeśvara Māhātmya), a Sanskrit mahākāvya.",
    "desc_mr": "श्रीव्याडेश्वरोदय (व्याडेश्वर माहात्म्य) — संस्कृत महाकाव्य.",
    "aliases": "vyadeshwar vyadeshwarodaya"
+  },
+  {
+   "id": "stotras",
+   "group": "stotras",
+   "repo": "sanskrit-stotras",
+   "deva": "संस्कृतस्तोत्राणि",
+   "en": "Sanskrit Stotras",
+   "mr": "संस्कृत स्तोत्रे",
+   "count": 223,
+   "unit_en": "stotras",
+   "unit_mr": "स्तोत्रे",
+   "contents": "contents/stotras.json",
+   "aliases": "stotra stotram suktam sukta kavacham ashtakam sahasranama hymn prayer shiva vishnu devi ganesha hanuman lakshmi durga rudram hanuman chalisa lalita vishnu sahasranama",
+   "desc_en": "223 hymns — Shaiva, Vaiṣṇava, Śākta, Vedic, Advaita and Kashmir Śaiva — each verse with grammar and translations.",
+   "desc_mr": "223 स्तोत्रे — शैव, वैष्णव, शाक्त, वैदिक, अद्वैत आणि काश्मीर शैव — प्रत्येक श्लोक व्याकरण आणि भाषांतरांसह."
   }
  ],
  "planned": [
@@ -351,13 +373,6 @@
    "deva": "ब्रह्मसूत्राणि",
    "desc_en": "The sūtras of Bādarāyaṇa with the classical bhāṣyas.",
    "desc_mr": "बादरायणांची सूत्रे, शास्त्रीय भाष्यांसह."
-  },
-  {
-   "en": "Stotras",
-   "mr": "स्तोत्रे",
-   "deva": "स्तोत्रसंग्रहः",
-   "desc_en": "A collection of Sanskrit stotras with meanings.",
-   "desc_mr": "अर्थासह संस्कृत स्तोत्रसंग्रह."
   },
   {
    "en": "More languages",

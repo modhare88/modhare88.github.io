@@ -7,7 +7,7 @@ def bl(en, mr): return f'<span class="bl-en lang-en">{E(en)}</span><span class="
 def fmt(n): return f"{n:,}"
 def card(it):
     url = f'{S["base"]}/{it["repo"]}/'
-    cnt = f'<span class="chip">{fmt(it["count"])} {bl("pages", "पाने")}</span>' if it.get("count") else ""
+    cnt = f'<span class="chip">{fmt(it["count"])} {bl(it.get("unit_en", "pages"), it.get("unit_mr", "पाने"))}</span>' if it.get("count") else ""
     veda = f'<span class="chip veda">{E(it["veda"])}</span>' if it.get("veda") else ""
     return (f'<a class="card" href="/{it["repo"]}/" data-group="{it["group"]}" data-q="{E((it["en"]+" "+it["mr"]+" "+it["deva"]+" "+it["desc_en"]+" "+it["desc_mr"]+" "+it.get("veda","")+" "+it.get("aliases","")+" "+it["repo"]).lower())}">'
             f'<div class="deva cdeva">{E(it["deva"])}</div><h3>{bl(it["en"], it["mr"])}</h3>'
@@ -32,6 +32,8 @@ chips = ['<button class="fchip on" data-f="all">%s</button>' % bl("All", "सर
 ld = {"@context": "https://schema.org", "@type": "WebSite", "name": S["title_en"], "url": S["base"] + "/", "inLanguage": ["en", "mr", "sa"]}
 CSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hub.css"), encoding="utf-8").read()
 JS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hub.js"), encoding="utf-8").read()
+CONTENTS = html.escape(json.dumps([{'id': i['id'], 'en': i['en'], 'mr': i['mr']} for i in D['items'] if i.get('contents')], ensure_ascii=False), quote=True)
+DATA = "".join(f'<script type="application/json" id="data-{i["id"]}">' + json.dumps(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), i["contents"]), encoding="utf-8")), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + '</script>' for i in D['items'] if i.get('contents'))
 page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -44,7 +46,7 @@ page = f'''<!DOCTYPE html>
 <script type="application/ld+json">{json.dumps(ld)}</script>
 <style>{CSS}</style>
 </head>
-<body data-lang="both">
+<body data-lang="both" data-contents='{CONTENTS}' data-base="{S['base']}">
 <div class="wrap">
 <header class="apphead">
  <a class="brand" href="/">ॐ <span>{bl("Sanskrit Library", "संस्कृत ग्रंथालय")}</span></a>
@@ -60,6 +62,7 @@ page = f'''<!DOCTYPE html>
  <p class="start">{bl("Start here:", "येथून सुरू करा:")} <a href="/bhagavad-gita/">Bhagavad Gītā</a> · <a href="/ishavasya-upanishad/">Īśāvāsya</a> · <a href="/katha-upanishad/">Kaṭha</a> · <a href="/patanjali/">Patañjali</a> · <a href="/dnyaneshwari/">Dnyāneśvarī</a></p>
 </section>
 <div class="filters" id="library" role="toolbar" aria-label="Filter">{"".join(chips)}</div>
+<section class="found" id="found" hidden><h2>{bl("Found inside the libraries", "ग्रंथालयांमध्ये सापडले")} <span class="n" id="foundn"></span></h2><ul id="foundlist"></ul><button class="more" id="foundmore" hidden>{bl("Show more", "आणखी दाखवा")}</button></section>
 <div id="shelves">{"".join(shelves)}</div>
 <p class="none" id="none" hidden>{bl("Nothing matches. Try another word.", "काहीही जुळले नाही. दुसरा शब्द वापरून पहा.")}</p>
 <section class="info" id="how">
@@ -78,6 +81,7 @@ page = f'''<!DOCTYPE html>
 </section>
 <footer class="foot"><a href="{S["github"]}">GitHub</a> · <a href="/privacy.html">{bl("Privacy", "गोपनीयता")}</a> · MIT License · <span class="deva">॥ श्रीकृष्णार्पणमस्तु ॥</span></footer>
 </div>
+{DATA}
 <script>{JS}</script>
 </body></html>'''
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "index.html"), "w", encoding="utf-8").write(page)
