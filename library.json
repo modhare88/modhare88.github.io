@@ -12,8 +12,8 @@
    "id": "upanishads",
    "en": "Upaniṣads",
    "mr": "उपनिषदे",
-   "sub_en": "The Śruti's philosophical core — eighteen Upaniṣads, studied passage by passage on their own pages.",
-   "sub_mr": "श्रुतीचा तात्त्विक गाभा — अठरा उपनिषदे, प्रत्येक मंत्र किंवा खंड स्वतंत्र पानावर."
+   "sub_en": "The Śruti's philosophical core — nineteen Upaniṣads, studied passage by passage on their own pages.",
+   "sub_mr": "श्रुतीचा तात्त्विक गाभा — एकोणीस उपनिषदे, प्रत्येक मंत्र किंवा खंड स्वतंत्र पानावर."
   },
   {
    "id": "gita",
@@ -295,6 +295,21 @@
    "desc_en": "Rudra declares himself to the gods; the Pāśupata vow.",
    "desc_mr": "रुद्राची देवांसमोर आत्मघोषणा आणि पाशुपत व्रत.",
    "aliases": "atharvashirsha atharvasiras atharvashiras shiras rudra shiva shaiva pashupata atharvasirsopanishad"
+  },
+  {
+   "id": "atmabodha",
+   "group": "upanishads",
+   "repo": "atmabodha-upanishad",
+   "deva": "आत्मबोधोपनिषत्",
+   "en": "Ātmabodha Upaniṣad",
+   "mr": "आत्मबोध उपनिषद",
+   "veda": "Ṛgveda",
+   "count": 2,
+   "unit_en": "khaṇḍas",
+   "unit_mr": "खंड",
+   "desc_en": "Nārāyaṇa in the heart-lotus, and the Ātman’s own “I am” declarations.",
+   "desc_mr": "हृदयकमळातील नारायण आणि आत्म्याच्या ‘मी आहे’ घोषणा.",
+   "aliases": "atmabodhopanishad atmaprabodha atmaprabodhopanishad atma bodha narayana ashtakshara pranava rigveda"
   },
   {
    "id": "gita",
