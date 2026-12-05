@@ -19,8 +19,8 @@
    "id": "gita",
    "en": "Gītā & Darśana",
    "mr": "गीता व दर्शन",
-   "sub_en": "The Gītās and the Yoga tradition.",
-   "sub_mr": "गीता आणि योगपरंपरा."
+   "sub_en": "The Gītās, the Brahma Sūtra and the Yoga tradition.",
+   "sub_mr": "गीता, ब्रह्मसूत्र आणि योगपरंपरा."
   },
   {
    "id": "acharyas",
@@ -348,6 +348,20 @@
    "aliases": "yoga sutra yogasutra mahabhashya"
   },
   {
+   "id": "brahmasutra",
+   "group": "gita",
+   "repo": "brahma-sutra",
+   "deva": "ब्रह्मसूत्रम्",
+   "en": "Brahma Sūtra",
+   "mr": "ब्रह्मसूत्र",
+   "count": 555,
+   "unit_en": "sūtras",
+   "unit_mr": "सूत्रे",
+   "desc_en": "The 555 sūtras of Bādarāyaṇa with Śaṅkara's Bhāṣya in Sanskrit, English and Marathi.",
+   "desc_mr": "बादरायणांची 555 सूत्रे — संस्कृत, इंग्रजी आणि मराठीतील शांकरभाष्यासह.",
+   "aliases": "brahma sutra brahmasutra brahmasutras brahma sutras vedanta sutra vedantasutra badarayana vyasa shankara sankara bhashya bhasya shariraka mimamsa uttara mimamsa advaita prasthanatraya"
+  },
+  {
    "id": "shankara",
    "group": "acharyas",
    "repo": "shankaracharya",
@@ -471,13 +485,6 @@
    "deva": "इतिहासः",
    "desc_en": "The two Itihāsas, verse by verse.",
    "desc_mr": "दोन्ही इतिहासग्रंथ, श्लोकशः."
-  },
-  {
-   "en": "Brahmasūtra",
-   "mr": "ब्रह्मसूत्र",
-   "deva": "ब्रह्मसूत्राणि",
-   "desc_en": "The sūtras of Bādarāyaṇa with the classical bhāṣyas.",
-   "desc_mr": "बादरायणांची सूत्रे, शास्त्रीय भाष्यांसह."
   },
   {
    "en": "More languages",
