@@ -420,6 +420,21 @@
    "aliases": "vyadeshwar vyadeshwarodaya"
   },
   {
+   "id": "sahyadri",
+   "group": "itihasa",
+   "repo": "sahyadri-khanda",
+   "deva": "सह्याद्रिखण्डम्",
+   "en": "Sahyādri-Khaṇḍa",
+   "mr": "सह्याद्रिखंड",
+   "veda": "Skanda Purāṇa",
+   "count": 6651,
+   "unit_en": "verses",
+   "unit_mr": "श्लोक",
+   "desc_en": "The Sahyādri-Khaṇḍa of the Skanda Purāṇa, with the Reṇukā, Maṅgīśa, Kāmākṣī and other māhātmyas, from da Cunha's 1877 edition.",
+   "desc_mr": "स्कंदपुराणातील सह्याद्रिखंड — रेणुका, मांगीश, कामाक्षी आदी माहात्म्यांसह; दा कुन्हा यांच्या १८७७ च्या आवृत्तीतून.",
+   "aliases": "sahyadri khanda sahyadrikhanda sahyadri-khand sahyadrikhand skanda purana skandapurana konkan goa parashurama parshuram renuka mahatmya chandrachud chandracuda nagavhaya mangesh mangeshi mangisha varunapura kamakshi gerson da cunha"
+  },
+  {
    "id": "stotras",
    "group": "stotras",
    "repo": "sanskrit-stotras",
