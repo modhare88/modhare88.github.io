@@ -57,12 +57,13 @@ page = f'''<!DOCTYPE html>
  <div class="deva om">॥ ॐ तत्सत् ॥</div>
  <h1>{bl(S["title_en"], S["title_mr"])}</h1>
  <p class="lead">{bl(S["tagline_en"], S["tagline_mr"])}</p>
- <div class="search"><input id="q" type="search" placeholder="Search — e.g. Gītā, Katha, Yoga, तत्त्वमसि" aria-label="Search the library" autocomplete="off"></div>
+ <div class="search"><input id="q" type="search" placeholder="Search — Gītā, Katha, Yoga, or a word like प्राण, prāṇa" aria-label="Search the library" autocomplete="off"></div>
  <ul class="stats"><li><b>{len(D["items"])}</b> {bl("libraries", "ग्रंथालये")}</li><li><b>{fmt(total)}+</b> {bl("verse pages", "श्लोक-पाने")}</li><li><b>3</b> {bl("languages: Sanskrit · English · मराठी", "भाषा: संस्कृत · इंग्रजी · मराठी")}</li><li><b>MIT</b> {bl("free & open", "मुक्त")}</li></ul>
  <p class="start">{bl("Start here:", "येथून सुरू करा:")} <a href="/bhagavad-gita/">Bhagavad Gītā</a> · <a href="/ishavasya-upanishad/">Īśāvāsya</a> · <a href="/katha-upanishad/">Kaṭha</a> · <a href="/patanjali/">Patañjali</a> · <a href="/dnyaneshwari/">Dnyāneśvarī</a></p>
 </section>
 <div class="filters" id="library" role="toolbar" aria-label="Filter">{"".join(chips)}</div>
 <section class="found" id="found" hidden><h2>{bl("Found inside the libraries", "ग्रंथालयांमध्ये सापडले")} <span class="n" id="foundn"></span></h2><ul id="foundlist"></ul><button class="more" id="foundmore" hidden>{bl("Show more", "आणखी दाखवा")}</button></section>
+<section class="found" id="wfound" hidden><h2>{bl("Words in the Upaniṣads", "उपनिषदांमधील शब्द")} <span class="n" id="wn"></span></h2><p id="wall"></p><ul id="wlist"></ul><button class="more" id="wmore" hidden>{bl("Show more", "आणखी दाखवा")}</button></section>
 <div id="shelves">{"".join(shelves)}</div>
 <p class="none" id="none" hidden>{bl("Nothing matches. Try another word.", "काहीही जुळले नाही. दुसरा शब्द वापरून पहा.")}</p>
 <section class="info" id="how">
